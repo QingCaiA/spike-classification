@@ -1,0 +1,484 @@
+$ lake env lean Statements.lean
+Spike.answer_exact {m a : Nat} (hm : 2 ≤ m) (ha : m < a) : Spike.SquareExact m a (Spike.answer m a)
+'Spike.answer_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Line.cert_31_161 : Spike.Line.Bad 100 0
+'Spike.Line.cert_31_161' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.body_lower {L n q b k : Nat} (hL : 5 ≤ L) (hq : 0 < q) (he : n + 3 ≤ q * (L + 2) + L) (hn : q * (L + 2) ≤ n)
+  (hc : Spike.Multi L n b k) : n * b ≤ k * q
+'Spike.body_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.border_lower {L n q b k : Nat} (hL : 5 ≤ L) (hq : 0 < q) (he : n + 2 ≤ q * (L + 2) + L) (hn : q * (L + 2) ≤ n)
+  (hc : Spike.Multi L n b k) : (4 * n - L) * b ≤ k * (4 * q)
+'Spike.border_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.square_border {m a q b k : Nat} (hm : 2 ≤ m) (ha : m < a) (hq : 0 < q)
+  (hn : a + m + 1 + 2 = q * (2 * m + 3) + (2 * m + 1)) (hc : Spike.SquareMulti m a b k) :
+  (4 * (a + m + 1) - (2 * m + 1)) * b ≤ k * (4 * q)
+'Spike.square_border' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.rounded {m a : Nat} (hm : 2 ≤ m) (ha : m < a) (h : Spike.meets m a = true) :
+  Spike.SquareExact m a (Spike.value (2 * m + 1) (a + m + 1))
+'Spike.rounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Trace.cert_11_100 : Spike.Trace.Bad 11 100 14 40 0
+'Spike.Trace.cert_11_100' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Trace.cert_11_113 : Spike.Trace.Bad 11 113 14 130 0
+'Spike.Trace.cert_11_113' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Trace.cert_11_22 : Spike.Trace.Bad 11 22 21 1 0
+'Spike.Trace.cert_11_22' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Trace.cert_11_35 : Spike.Trace.Bad 11 35 17 13 0
+'Spike.Trace.cert_11_35' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Trace.cert_11_48 : Spike.Trace.Bad 11 48 15 8 0
+'Spike.Trace.cert_11_48' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Trace.cert_11_61 : Spike.Trace.Bad 11 61 15 30 0
+'Spike.Trace.cert_11_61' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Trace.cert_11_74 : Spike.Trace.Bad 11 74 14 14 0
+'Spike.Trace.cert_11_74' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Trace.cert_11_87 : Spike.Trace.Bad 11 87 14 28 0
+'Spike.Trace.cert_11_87' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Trace.cert_31_161 : Spike.Trace.Bad 31 161 39 24 0
+'Spike.Trace.cert_31_161' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Trace.cert_49_200 : Spike.Trace.Bad 49 200 65 40 0
+'Spike.Trace.cert_49_200' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Trace.cert_5_10 : Spike.Trace.Bad 5 10 9 20 0
+'Spike.Trace.cert_5_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Trace.cert_5_17 : Spike.Trace.Bad 5 17 8 20 0
+'Spike.Trace.cert_5_17' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Trace.cert_7_14 : Spike.Trace.Bad 7 14 13 1 0
+'Spike.Trace.cert_7_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Trace.cert_7_23 : Spike.Trace.Bad 7 23 11 9 0
+'Spike.Trace.cert_7_23' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Trace.cert_7_32 : Spike.Trace.Bad 7 32 10 8 0
+'Spike.Trace.cert_7_32' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Trace.cert_7_41 : Spike.Trace.Bad 7 41 10 22 0
+'Spike.Trace.cert_7_41' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Trace.cert_9_18 : Spike.Trace.Bad 9 18 17 1 0
+'Spike.Trace.cert_9_18' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Trace.cert_9_29 : Spike.Trace.Bad 9 29 14 11 0
+'Spike.Trace.cert_9_29' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Trace.cert_9_40 : Spike.Trace.Bad 9 40 13 17 0
+'Spike.Trace.cert_9_40' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Trace.cert_9_51 : Spike.Trace.Bad 9 51 12 11 0
+'Spike.Trace.cert_9_51' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Trace.cert_9_62 : Spike.Trace.Bad 9 62 12 23 0
+'Spike.Trace.cert_9_62' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Trace.cert_9_73 : Spike.Trace.Bad 9 73 12 40 0
+'Spike.Trace.cert_9_73' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Trace.fork {L n h M s : Nat} (i j t : Nat) (ok : L < n ∧ 2 * n < 1024 ∧ M < 256 ∧ i < j ∧ j ≤ M)
+  (left : Spike.Trace.Bad L n h M (Spike.Trace.plus L n s i j t))
+  (right : Spike.Trace.Bad L n h M (Spike.Trace.minus L n s i j t)) : Spike.Trace.Bad L n h M s
+'Spike.Trace.fork' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Trace.verify {L n h M s : Nat} (fuel data : Nat) (hpass : Spike.Trace.test L n h M fuel s data = true) :
+  Spike.Trace.Bad L n h M s
+'Spike.Trace.verify' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Trace.empty {L n h M : Nat} (bad : Spike.Trace.Bad L n h M 0) (x : Nat → Nat) (v : Spike.Trace.Valid L n h M x) :
+  False
+'Spike.Trace.empty' depends on axioms: [propext, Quot.sound]
+Spike.Rectangle.comparison_identity {L n q : Nat} (hq : 2 ≤ q) (hL : 5 ≤ L) (hn : n + 2 = q * (L + 2) + L) :
+  n * Spike.Rectangle.boxCount q + (q - 1) * 4 = q * Spike.Rectangle.boxPeriod L n q + (q - 1) * ((q - 2) * (L - 4))
+'Spike.Rectangle.comparison_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Rectangle.strict_comparison {L n q : Nat} (hq : 2 ≤ q) (hL : 5 ≤ L) (hn : n + 2 = q * (L + 2) + L) :
+  q * Spike.Rectangle.boxPeriod L n q < n * Spike.Rectangle.boxCount q ↔ 4 < (q - 2) * (L - 4)
+'Spike.Rectangle.strict_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Rectangle.endpoint_identity {L n q : Nat} (hq : 2 ≤ q) (hL : 5 ≤ L) (hn : n + 2 = q * (L + 2) + L)
+  (he : L = q + 3) : (L + 3) * Spike.Rectangle.boxCount q + 10 * q = Spike.Rectangle.boxPeriod L n q + q * q + 8
+'Spike.Rectangle.endpoint_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Rectangle.endpoint_comparison {L n q : Nat} (hq : 2 ≤ q) (hL : 5 ≤ L) (hn : n + 2 = q * (L + 2) + L)
+  (he : L = q + 3) : Spike.Rectangle.boxPeriod L n q < (L + 3) * Spike.Rectangle.boxCount q ↔ 10 ≤ q
+'Spike.Rectangle.endpoint_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Rectangle.endpoint_rectangle {m a : Nat} (hm : 2 ≤ m) (ha : m < a)
+  (he : (2 * m - 1) * (2 * m + 3) - 4 = a + m + 1) :
+  have b := Spike.Rectangle.boxCount (2 * m - 2);
+  have k := Spike.Rectangle.boxPeriod (2 * m + 1) (a + m + 1) (2 * m - 2);
+  0 < b ∧
+    0 < k ∧
+      Spike.SquareMulti m a b k ∧
+        (k < (2 * m + 4) * b ↔ 6 ≤ m) ∧
+          ∃ S,
+            (∀ (x : Int), S (x + ↑k) ↔ S x) ∧
+              (∀ (x y t : Int), Spike.SquareAdj m a x y → S (x + t) → ¬S (y + t)) ∧
+                ∀ (z : Int), ∃ l, l.Nodup ∧ l.length = b ∧ ∀ (r : Nat), r ∈ l ↔ r < k ∧ S (z + ↑r)
+'Spike.Rectangle.endpoint_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Rectangle.endpoint_obstruction {m a : Nat} (hm : 6 ≤ m) (ha : m < a)
+  (he : (2 * m - 1) * (2 * m + 3) - 4 = a + m + 1) :
+  ∃ b k,
+    0 < b ∧
+      0 < k ∧
+        Spike.SquareMulti m a b k ∧
+          k < (2 * m + 4) * b ∧
+            ∃ S,
+              (∀ (x : Int), S (x + ↑k) ↔ S x) ∧
+                (∀ (x y t : Int), Spike.SquareAdj m a x y → S (x + t) → ¬S (y + t)) ∧
+                  ∀ (z : Int), ∃ l, l.Nodup ∧ l.length = b ∧ ∀ (r : Nat), r ∈ l ↔ r < k ∧ S (z + ↑r)
+'Spike.Rectangle.endpoint_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.counter : Spike.SquareCan 15 145 40
+'Spike.counter' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Family.upper (t : Nat) : Spike.SquareCan (10 * t + 15) (90 * t + 145) (2 * ((86 * t + 145) / 7))
+'Spike.Family.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Family.strict_bound (t : Nat) (ht : t ≠ 1) : 2 * ((86 * t + 145) / 7) < 25 * t + 41
+'Spike.Family.strict_bound' depends on axioms: [propext, Quot.sound]
+Spike.Family.parameters (t : Nat) : (100 * t + 161) / (20 * t + 33) = 4 ∧ (100 * t + 161) % (20 * t + 33) = 20 * t + 29
+'Spike.Family.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Family.candidate (t : Nat) : Spike.value (20 * t + 31) (100 * t + 161) = 25 * t + 41
+'Spike.Family.candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Family.unbounded_gap (b : Nat) :
+  ∃ m a k, 2 ≤ m ∧ m < a ∧ Spike.SquareCan m a k ∧ k + b < Spike.value (2 * m + 1) (a + m + 1)
+'Spike.Family.unbounded_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Rectangle.cover_upper {m a q h : Nat} (hm : 2 ≤ m) (ha : m < a) (hq : 2 ≤ q)
+  (hn : a + m + 1 + 2 = q * (2 * m + 3) + (2 * m + 1))
+  (hc : Spike.Rectangle.boxPeriod (2 * m + 1) (a + m + 1) q ≤ 2 * Spike.Rectangle.boxCount q * h) :
+  Spike.SquareCan m a (2 * (h + 1))
+'Spike.Rectangle.cover_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Rectangle.cover_ceiling {m a q : Nat} (hm : 2 ≤ m) (ha : m < a) (hq : 2 ≤ q)
+  (hn : a + m + 1 + 2 = q * (2 * m + 3) + (2 * m + 1)) :
+  have P := Spike.Rectangle.boxPeriod (2 * m + 1) (a + m + 1) q;
+  have N := Spike.Rectangle.boxCount q;
+  Spike.SquareCan m a (2 * ((P - 1) / (2 * N) + 1 + 1))
+'Spike.Rectangle.cover_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Rectangle.fixed_quotient_gap (q b : Nat) (hq : 3 ≤ q) :
+  ∃ m a k,
+    2 ≤ m ∧
+      m < a ∧
+        (a + m + 1) / (2 * m + 3) = q ∧
+          (a + m + 1) % (2 * m + 3) = 2 * m - 1 ∧ Spike.SquareCan m a k ∧ k + b < Spike.value (2 * m + 1) (a + m + 1)
+'Spike.Rectangle.fixed_quotient_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.density_transfer {L n b k P Q : Nat} (hn : L < n) (hc : Spike.Multi L n b k)
+  (h :
+    ∀ (N T : Nat) (x : Int → Int),
+      0 < N →
+        (∀ (i : Int), x (i + ↑N) = x i + ↑T) →
+          (∀ (i j : Int), i < j → x i < x j ∧ ¬Spike.Ban L n (x j - x i).toNat) → P * N ≤ Q * T) :
+  P * b ≤ k * Q
+'Spike.density_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.edge_lower {L n q b k d P m : Nat} (hL : 5 ≤ L) (hq : 0 < q) (he : n + d = q * (L + 2) + L + 1)
+  (hp : d = 2 ∧ P = L ∧ m = 2 ∨ d = 1 ∧ P = 2 * L + 1 ∧ m = 3) (hc : Spike.Multi L n b k) :
+  (m * n - P) * b ≤ k * (m * q)
+'Spike.edge_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.exception_charge {L d s b c e A B X Y P n : Nat} (hL : 5 ≤ L) (hd : d = 1 ∨ d = 2)
+  (hD : d + s ≤ A + B + c + e + 2 * b) (hb : L * b ≤ s) (ha : A ≤ 1) (ha' : B ≤ 1) (hX : L * c ≤ X) (hY : L * e ≤ Y)
+  (hx : s = 0 → A ≤ X) (hy : s = 0 → B ≤ Y) (hp : d = 2 ∧ P = L ∧ n = 2 ∨ d = 1 ∧ P = 2 * L + 1 ∧ n = 3) :
+  2 * (n * (L + 1 + s)) ≤ 2 * P + (A + B) * P + n * (X + Y)
+'Spike.exception_charge' depends on axioms: [propext, Quot.sound]
+Spike.stateCount_le (m a k : Nat) : Spike.stateCount m a k ≤ k ^ (2 * a)
+'Spike.stateCount_le' depends on axioms: [propext, Quot.sound]
+Spike.square_finite_iff {m a k : Nat} (hm : 2 ≤ m) (ha : m < a) : Spike.finiteTest m a k = true ↔ Spike.SquareCan m a k
+'Spike.square_finite_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.square_period_iff {m a k : Nat} (hm : 2 ≤ m) (ha : m < a) :
+  Spike.SquareCan m a k ↔
+    ∃ p,
+      0 < p ∧
+        p ≤ Spike.stateCount m a k ∧
+          ∃ c, (∀ (x : Int), c x < k) ∧ (∀ (x y : Int), Spike.SquareAdj m a x y → c x ≠ c y) ∧ Spike.Period p c
+'Spike.square_period_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.tighten_exact {m a k : Nat} (hm : 2 ≤ m) (ha : m < a) (hc : Spike.SquareCan m a k) :
+  Spike.SquareExact m a (Spike.tighten m a k)
+'Spike.tighten_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.square_classify {m a : Nat} (hm : 2 ≤ m) (ha : m < a) : Spike.SquareExact m a (Spike.classify m a)
+'Spike.square_classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.early {m a : Nat} (hm : 2 ≤ m) (ha : m < a) (hq : (a + m + 1) / (2 * m + 3) ≤ 2) :
+  Spike.SquareExact m a (Spike.value (2 * m + 1) (a + m + 1))
+'Spike.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.first_upper : Spike.SquareCan 24 175 66
+'Spike.first_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.first_quotient :
+  (∀ (m a k : Nat),
+      2 ≤ m → m < a → Spike.SquareCan m a k → k < Spike.value (2 * m + 1) (a + m + 1) → 3 ≤ (a + m + 1) / (2 * m + 3)) ∧
+    (175 + 24 + 1) / (2 * 24 + 3) = 3 ∧ Spike.value (2 * 24 + 1) (175 + 24 + 1) = 67 ∧ Spike.SquareCan 24 175 66
+'Spike.first_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.square_multi_upper {m a b k : Nat} (hm : 2 ≤ m) (ha : m < a)
+  (h : (Spike.ratio (2 * m + 1) (a + m + 1)).fst * b ≤ k * (Spike.ratio (2 * m + 1) (a + m + 1)).snd) :
+  Spike.SquareMulti m a b k
+'Spike.square_multi_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.square_multi_except {m a b k : Nat} (hm : 2 ≤ m) (ha : m < a) (h : (a + m + 1) % (2 * m + 3) ≠ 2 * m - 1) :
+  Spike.SquareMulti m a b k ↔
+    (Spike.ratio (2 * m + 1) (a + m + 1)).fst * b ≤ k * (Spike.ratio (2 * m + 1) (a + m + 1)).snd
+'Spike.square_multi_except' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.square_upper {m a : Nat} (hm : 2 ≤ m) (ha : m < a) : Spike.SquareCan m a (Spike.value (2 * m + 1) (a + m + 1))
+'Spike.square_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.square_except {m a : Nat} (hm : 2 ≤ m) (ha : m < a)
+  (h : (a + m + 1) % (2 * m + 3) ≠ 2 * m - 1 ∨ 2 * m - 1 ≤ (a + m + 1) / (2 * m + 3)) :
+  Spike.SquareExact m a (Spike.value (2 * m + 1) (a + m + 1))
+'Spike.square_except' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.square_finish {m a : Nat} (hm : 2 ≤ m) (ha : m < a)
+  (h :
+    (a + m + 1) % (2 * m + 3) = 2 * m - 1 →
+      (a + m + 1) / (2 * m + 3) < 2 * m - 1 →
+        ∀ (k : Nat), Spike.SquareCan m a k → a + m + 1 ≤ k * ((a + m + 1) / (2 * m + 3))) :
+  Spike.SquareExact m a (Spike.value (2 * m + 1) (a + m + 1))
+'Spike.square_finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.square_finish_multi {m a b k : Nat} (hm : 2 ≤ m) (ha : m < a)
+  (h :
+    (a + m + 1) % (2 * m + 3) = 2 * m - 1 →
+      Spike.SquareMulti m a b k → (a + m + 1) * b ≤ k * ((a + m + 1) / (2 * m + 3))) :
+  Spike.SquareMulti m a b k ↔
+    (Spike.ratio (2 * m + 1) (a + m + 1)).fst * b ≤ k * (Spike.ratio (2 * m + 1) (a + m + 1)).snd
+'Spike.square_finish_multi' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Rectangle.general_size {L n q : Nat} (hq : 2 ≤ q) (hL : 5 ≤ L) (hn : n + 2 = q * (L + 2) + L) :
+  0 < 3 * q - 2 ∧ 0 < 2 * q - 1 ∧ 2 * n ≤ (3 * q - 1) * (2 * n - L) - (3 * n - 2 * L - 1) - 1
+'Spike.Rectangle.general_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Rectangle.general {L n q : Nat} (hq : 2 ≤ q) (hL : 5 ≤ L) (hn : n + 2 = q * (L + 2) + L) :
+  Spike.Rectangle.certified L n (3 * q - 2) (2 * q - 1) ((3 * q - 1) * (2 * n - L) - (3 * n - 2 * L - 1) - 1)
+    (2 * ↑n - ↑L) (3 * ↑n - 2 * ↑L - 1)
+'Spike.Rectangle.general' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Rectangle.general_multi {m a q : Nat} (hm : 2 ≤ m) (ha : m < a) (hq : 2 ≤ q)
+  (hn : a + m + 1 + 2 = q * (2 * m + 3) + (2 * m + 1)) :
+  Spike.SquareMulti m a ((3 * q - 2) * (2 * q - 1))
+    ((3 * q - 1) * (2 * (a + m + 1) - (2 * m + 1)) - (3 * (a + m + 1) - 2 * (2 * m + 1) - 1) - 1)
+'Spike.Rectangle.general_multi' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Line.fork {M s : Nat} (i j t : Nat) (ok : M < 256 ∧ i < j ∧ j ≤ M)
+  (left : Spike.Line.Bad M (Spike.Trace.plus 31 161 s i j t))
+  (right : Spike.Line.Bad M (Spike.Trace.minus 31 161 s i j t)) : Spike.Line.Bad M s
+'Spike.Line.fork' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Line.verify {M s : Nat} (fuel data : Nat) (hpass : Spike.Line.test M fuel s data = true) : Spike.Line.Bad M s
+'Spike.Line.verify' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Line.empty {M : Nat} (bad : Spike.Line.Bad M 0) (u : Nat) (x : Nat → Nat)
+  (v : Spike.Trace.Valid (31 + 140 * u) (161 + 700 * u) (39 + 172 * u) M x) : False
+'Spike.Line.empty' depends on axioms: [propext, Quot.sound]
+Spike.Rectangle.periodic (U V P : Nat) (A B x : Int) :
+  Spike.Rectangle.member U V P A B (x + ↑P) ↔ Spike.Rectangle.member U V P A B x
+'Spike.Rectangle.periodic' depends on axioms: [propext, Quot.sound]
+Spike.Rectangle.independent {L n U V P : Nat} {A B : Int} (hc : Spike.Rectangle.certified L n U V P A B) (hu : 0 < U)
+  (hl : L < n) (hp : 2 * n ≤ P) {x : Int} {d : Nat} (hd : Spike.Ban L n d) :
+  Spike.Rectangle.member U V P A B x → ¬Spike.Rectangle.member U V P A B (x + ↑d)
+'Spike.Rectangle.independent' depends on axioms: [propext, Quot.sound]
+Spike.Rectangle.count {L n U V P : Nat} {A B : Int} (hc : Spike.Rectangle.certified L n U V P A B) (hu : 0 < U)
+  (hp : 0 < P) (z : Int) :
+  have l := Spike.Rectangle.offsets U V P A B z;
+  l.Nodup ∧ l.length = U * V ∧ ∀ (r : Nat), r ∈ l ↔ r < P ∧ Spike.Rectangle.member U V P A B (z + ↑r)
+'Spike.Rectangle.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Rectangle.multi {L n U V P : Nat} {A B : Int} (hc : Spike.Rectangle.certified L n U V P A B) (hu : 0 < U)
+  (hl : L < n) (hp : 0 < P) (hn : 2 * n ≤ P) : Spike.Multi L n (U * V) P
+'Spike.Rectangle.multi' depends on axioms: [propext, Quot.sound]
+Spike.Rectangle.square_of_certified {U V P : Nat} {A B : Int} {m a : Nat} (hm : 2 ≤ m) (ha : m < a) (hu : 0 < U)
+  (hp : 2 * (a + m + 1) ≤ P) (hc : Spike.Rectangle.certified (2 * m + 1) (a + m + 1) U V P A B) :
+  Spike.SquareMulti m a (U * V) P
+'Spike.Rectangle.square_of_certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Rectangle.square_independent {U V P : Nat} {A B : Int} {m a : Nat} (hm : 2 ≤ m) (ha : m < a) (hu : 0 < U)
+  (hp : 2 * (a + m + 1) ≤ P) (hc : Spike.Rectangle.certified (2 * m + 1) (a + m + 1) U V P A B) :
+  have S := Spike.Rectangle.member U V P A B;
+  (∀ (x : Int), S (x + ↑P) ↔ S x) ∧
+    (∀ (x y t : Int), Spike.SquareAdj m a x y → S (x + t) → ¬S (y + t)) ∧
+      ∀ (z : Int),
+        have l := Spike.Rectangle.offsets U V P A B z;
+        l.Nodup ∧ l.length = U * V ∧ ∀ (r : Nat), r ∈ l ↔ r < P ∧ S (z + ↑r)
+'Spike.Rectangle.square_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Rectangle.obstruction :
+  have S := Spike.Rectangle.member 28 19 8504 309 456;
+  (∀ (x : Int), S (x + 8504) ↔ S x) ∧
+    (∀ (x : Int) (d : Nat), Spike.Ban 13 161 d → S x → ¬S (x + ↑d)) ∧
+      ∀ (z : Int),
+        have l := Spike.Rectangle.offsets 28 19 8504 309 456 z;
+        l.Nodup ∧ l.length = 532 ∧ 8504 < 16 * l.length ∧ ∀ (r : Nat), r ∈ l ↔ r < 8504 ∧ S (z + ↑r)
+'Spike.Rectangle.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Rectangle.folded_counterexample :
+  Spike.SquareMulti 6 154 532 8504 ∧ 0 < 532 ∧ 8504 < 16 * 532 ∧ 10 * 8504 < 161 * 532
+'Spike.Rectangle.folded_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Row.pair {L n : Nat} {x : Int → Int} (h : Spike.Row L n x) {i j : Int} (lt : i < j) :
+  x i + ↑L ≤ x j ∧ (x j + ↑L < x i + ↑n ∨ x i + ↑n ≤ x j) ∧ x j - x i + ↑L + 1 ≠ 2 * ↑n
+'Spike.Row.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Row.span {L n : Nat} {x : Int → Int} (h : Spike.Row L n x) {i j : Int} (le : i ≤ j) : x i + (j - i) * ↑L ≤ x j
+'Spike.Row.span' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Row.cuts {L n : Nat} {x : Int → Int} (h : Spike.Row L n x) : ∃ f g, Spike.Row.Cuts n x f g
+'Spike.Row.cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Row.far {n : Nat} {x f g : Int → Int} (c : Spike.Row.Cuts n x f g) (i : Int) :
+  x i + ↑n ≤ x (f i) ∧ x (g i) + ↑n ≤ x i
+'Spike.Row.far' depends on axioms: [propext]
+Spike.Row.bounds {L n : Nat} {x : Int → Int} (h : Spike.Row L n x) {f g : Int → Int} (c : Spike.Row.Cuts n x f g)
+  (i : Int) : g i < i ∧ i < f i
+'Spike.Row.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Row.nearR {L n : Nat} {x : Int → Int} (h : Spike.Row L n x) {f g : Int → Int} (c : Spike.Row.Cuts n x f g)
+  {i j : Int} (a : j < f i) : x j + ↑L < x i + ↑n
+'Spike.Row.nearR' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Row.nearL {L n : Nat} {x : Int → Int} (h : Spike.Row L n x) {f g : Int → Int} (c : Spike.Row.Cuts n x f g)
+  {i j : Int} (a : g i < j) : x i + ↑L < x j + ↑n
+'Spike.Row.nearL' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Row.pack {L n : Nat} {x : Int → Int} (h : Spike.Row L n x) {f g : Int → Int} (c : Spike.Row.Cuts n x f g)
+  (i : Int) (q : Nat) : x i + ↑q * ↑L + (f (i + ↑q) - f i) + (g (i + ↑q) - g i) ≤ x (i + ↑q)
+'Spike.Row.pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.peak {L n k h : Nat} (hn : L < n) (hc : Spike.Can L n k) (hk : k ≤ h) (M : Nat) :
+  ∃ x,
+    x 0 = 0 ∧
+      (∀ (i : Nat), i ≤ M → x i ≤ h * i) ∧
+        ∀ (i j : Nat), i < j → j ≤ M → x i + L * (j - i) ≤ x j ∧ ¬Spike.Ban L n (x j - x i)
+'Spike.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.Rectangle.firstBox : Spike.Rectangle.certified 49 200 7 5 2306 351 501
+'Spike.Rectangle.firstBox' depends on axioms: [propext, Quot.sound]
+Spike.Rectangle.ordinary : Spike.Rectangle.certified 31 161 10 7 2780 291 420
+'Spike.Rectangle.ordinary' depends on axioms: [propext, Quot.sound]
+Spike.Rectangle.density : Spike.Rectangle.certified 13 161 28 19 8504 309 456
+'Spike.Rectangle.density' depends on axioms: [propext, Quot.sound]
+Spike.small {m a : Nat} (hm : 2 ≤ m) (hm' : m ≤ 5) (ha : m < a) :
+  Spike.SquareExact m a (Spike.value (2 * m + 1) (a + m + 1))
+'Spike.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.all_gaps {m a k : Nat} (ht : (m, a, k) ∈ Spike.gaps) : Spike.SquareExact m a k
+'Spike.all_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.example_28 : Spike.SquareExact 3 28 11
+'Spike.example_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.critical_small : Spike.SquareExact 3 37 11 ∧ Spike.SquareExact 4 68 13 ∧ Spike.SquareExact 5 107 15
+'Spike.critical_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.exact_15 : Spike.SquareExact 15 145 40 ∧ Spike.value 31 161 = 41
+'Spike.exact_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.exact_24 : Spike.SquareExact 24 175 66 ∧ Spike.value 49 200 = 67
+'Spike.exact_24' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.progression (s : Nat) :
+  Spike.SquareExact (70 * s + 15) (630 * s + 145) (172 * s + 40) ∧
+    Spike.value (2 * (70 * s + 15) + 1) (630 * s + 145 + (70 * s + 15) + 1) = 175 * s + 41
+'Spike.progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.cyclic_charge {N T q P m : Nat} {x R : Int → Int} (hper : ∀ (i : Int), x (i + ↑N) = x i + ↑T)
+  (hr : ∀ (i : Int), R (i + ↑N) = R i)
+  (h : ∀ (i : Int), 2 * ↑P + 2 * R i ≤ 2 * ↑m * (x (i + ↑q) - x i) + R (i - ↑q) + R (i + ↑q)) : P * N ≤ m * q * T
+'Spike.cyclic_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.gap_counts : Spike.gaps3.length = 10 ∧ Spike.gaps4.length = 20 ∧ Spike.gaps5.length = 33 ∧ Spike.gaps.length = 63
+'Spike.gap_counts' does not depend on any axioms
+Spike.gap_unique : (List.map (fun t => (t.fst, t.snd.fst)) Spike.gaps).Nodup
+'Spike.gap_unique' does not depend on any axioms
+Spike.gaps_iff {m a k : Nat} :
+  (m, a, k) ∈ Spike.gaps ↔ 3 ≤ m ∧ m ≤ 5 ∧ m < a ∧ Spike.legacyNone m a = true ∧ k = Spike.value (2 * m + 1) (a + m + 1)
+'Spike.gaps_iff' depends on axioms: [propext, Quot.sound]
+Spike.gaps_exact
+  (small : ∀ {m a : Nat}, 2 ≤ m → m ≤ 5 → m < a → Spike.SquareExact m a (Spike.value (2 * m + 1) (a + m + 1)))
+  {m a k : Nat} : (m, a, k) ∈ Spike.gaps → Spike.SquareExact m a k
+'Spike.gaps_exact' depends on axioms: [propext, Quot.sound]
+Spike.square_late {m a : Nat} (hm : 2 ≤ m) (ha : m < a) (h : (2 * m - 1) * (2 * m + 3) - 4 < a + m + 1) :
+  Spike.SquareExact m a
+    (if (a + m + 1) % (2 * m + 3) = 0 ∨ (a + m + 1) % (2 * m + 3) = 2 * m + 2 then 2 * m + 3 else 2 * m + 4)
+'Spike.square_late' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.square_endpoint_upper {m a : Nat} (hm : 2 ≤ m) (ha : m < a) (h : (2 * m - 1) * (2 * m + 3) - 4 = a + m + 1) :
+  Spike.SquareCan m a (2 * m + 5)
+'Spike.square_endpoint_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.half_upper {L n q k : Nat} (hL : 5 ≤ L) (ho : L % 2 = 1) (hq : 0 < q) (he : n = q * (L + 2) + (L - 1))
+  (hk : 2 * n - L ≤ k * (2 * q)) : Spike.Can L n k
+'Spike.half_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.third_upper {L n q k : Nat} (hL : 5 ≤ L) (hq : 0 < q) (he : n = q * (L + 2) + L)
+  (hk : 3 * n - 2 * L - 1 ≤ k * (3 * q)) : Spike.Can L n k
+'Spike.third_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.half_multi {L n q b k : Nat} (hL : 5 ≤ L) (ho : L % 2 = 1) (hq : 0 < q) (he : n = q * (L + 2) + (L - 1))
+  (hk : (2 * n - L) * b ≤ k * (2 * q)) : Spike.Multi L n b k
+'Spike.half_multi' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.third_multi {L n q b k : Nat} (hL : 5 ≤ L) (hq : 0 < q) (he : n = q * (L + 2) + L)
+  (hk : (3 * n - 2 * L - 1) * b ≤ k * (3 * q)) : Spike.Multi L n b k
+'Spike.third_multi' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.arc_bins {L n k P q : Nat} (s : Int) (hq : 0 < q) (hp : 0 < P) (hk : P ≤ k * q)
+  (hstep : ∀ (d : Nat), Spike.Ban L n d → ∃ e z, ↑d * s = e + ↑P * z ∧ ↑q ≤ e ∧ e + ↑q ≤ ↑P) : Spike.Can L n k
+'Spike.arc_bins' depends on axioms: [propext, Quot.sound]
+Spike.three_upper {L k : Nat} (hL : 5 ≤ L) (hodd : L % 2 = 1) (hk : 5 * L + 6 ≤ k * 4) : Spike.Can L (3 * L + 3) k
+'Spike.three_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.four_upper {L k : Nat} (hL : 5 ≤ L) (hk : 7 * L + 11 ≤ k * 6) : Spike.Can L (3 * L + 4) k
+'Spike.four_upper' depends on axioms: [propext, Quot.sound]
+Spike.total_zero (f : Nat → Nat) : Spike.total 0 f = 0
+'Spike.total_zero' does not depend on any axioms
+Spike.total_step (n : Nat) (f : Nat → Nat) : Spike.total (n + 1) f = Spike.total n f + f n
+'Spike.total_step' does not depend on any axioms
+Spike.tot_eq {n a : Nat} {f : Nat → Nat} (h : ∀ (i : Nat), i < n → f i = a) : Spike.total n f = n * a
+'Spike.tot_eq' depends on axioms: [propext, Quot.sound]
+Spike.tot_bound {n a : Nat} {f : Nat → Nat} (h : ∀ (i : Nat), i < n → f i ≤ a) :
+  Spike.total n f ≤ n * a ∧ (Spike.total n f = n * a → ∀ (i : Nat), i < n → f i = a)
+'Spike.tot_bound' depends on axioms: [propext, Quot.sound]
+Spike.tot_swap (m n : Nat) (f : Nat → Nat → Nat) :
+  (Spike.total m fun i => Spike.total n (f i)) = Spike.total n fun j => Spike.total m fun i => f i j
+'Spike.tot_swap' depends on axioms: [propext, Quot.sound]
+Spike.cl_ok {L n b k : Nat} {f : Int → Nat → Nat} (hf : Spike.Fold L n b k f) (a : Nat) :
+  Spike.Col L n (Spike.column b f a)
+'Spike.cl_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.cl_sum {L n b k : Nat} {f : Int → Nat → Nat} (hf : Spike.Fold L n b k f) (i : Nat) :
+  (Spike.total k fun a => Spike.column b f a i) = b
+'Spike.cl_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.cycle_upper {L n q k : Nat} (_hL : 4 ≤ L) (hq : 0 < q) (hsep : q * (L + 2) ≤ n) (hsize : n ≤ k * q) :
+  ∃ c, Spike.Proper L n k c ∧ Spike.Period n c ∧ ∀ (x : Int) (d : Nat), 1 ≤ d → d ≤ L + 1 → c x ≠ c (x + ↑d)
+'Spike.cycle_upper' depends on axioms: [propext, Quot.sound]
+Spike.residue_upper {L n : Nat} (hL : 4 ≤ L) (_hn : L < n) (h : n % (L + 2) = 0 ∨ n % (L + 2) = L + 1) :
+  Spike.Can L n (L + 2)
+'Spike.residue_upper' depends on axioms: [propext, Quot.sound]
+Spike.double_lower {L k : Nat} (hL : 5 ≤ L) (hc : Spike.Can L (3 * L + 2) k) : 3 * L + 2 ≤ k * 2
+'Spike.double_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.square_adj_iff {m a : Nat} (hm : 2 ≤ m) (ha : m < a) (x y : Int) :
+  Spike.SquareAdj m a x y ↔ Spike.Ban (2 * m + 1) (a + m + 1) (x - y).natAbs
+'Spike.square_adj_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.square_can_iff {m a k : Nat} (hm : 2 ≤ m) (ha : m < a) :
+  Spike.SquareCan m a k ↔ Spike.Can (2 * m + 1) (a + m + 1) k
+'Spike.square_can_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.square_exact_iff {m a k : Nat} (hm : 2 ≤ m) (ha : m < a) :
+  Spike.SquareExact m a k ↔ Spike.Exact (2 * m + 1) (a + m + 1) k
+'Spike.square_exact_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.clique_bound {L n k : Nat} (_hL : 4 ≤ L) (hn : L < n) (hc : Spike.Can L n k) : L + 2 ≤ k
+'Spike.clique_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.rigid {L n : Nat} {c : Int → Nat} (hL : 4 ≤ L) (hn : L < n) (hc : Spike.Proper L n (L + 2) c) :
+  Spike.Period (L + 2) c
+'Spike.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.necessary {L n : Nat} (hL : 4 ≤ L) (hn : L < n) (hc : Spike.Can L n (L + 2)) :
+  n % (L + 2) = 0 ∨ n % (L + 2) = L + 1
+'Spike.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.circular_upper {L n t : Nat} (hL : 4 ≤ L) (ht : 0 < t) (hsep : t * (L + 2) ≤ n) (x : Int) (d : Nat)
+  (hd : Spike.Ban L n d) :
+  have u := (x * ↑t % ↑n).toNat;
+  have v := ((x + ↑d) * ↑t % ↑n).toNat;
+  u + t ≤ v ∧ v + t ≤ u + n ∨ v + t ≤ u ∧ u + t ≤ v + n
+'Spike.circular_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.scale_upper {L n t b k : Nat} (hL : 4 ≤ L) (ht : 0 < t) (hsep : t * (L + 2) ≤ n) (hsize : n * b ≤ k * t) :
+  Spike.Multi L n b k
+'Spike.scale_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.fold_bridge {m a b k : Nat} (hm : 2 ≤ m) (ha : m < a) :
+  Spike.SquareMulti m a b k ↔ Spike.Multi (2 * m + 1) (a + m + 1) b k
+'Spike.fold_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.square_dichotomy {m a t : Nat} (hm : 2 ≤ m) (ha : m < a) (ht : t = (a + m) / (2 * m + 1)) :
+  (Spike.SquareMulti m a t (a + m + 1) ↔ t * (2 * m + 3) ≤ a + m + 1) ∧
+    (t * (2 * m + 3) ≤ a + m + 1 → ∀ (b k : Nat), Spike.SquareMulti m a b k ↔ (a + m + 1) * b ≤ k * t) ∧
+      (a + m + 1 < t * (2 * m + 3) →
+        ∀ (b k : Nat),
+          Spike.SquareMulti m a b k → (2 * (a + m + 1) + 1) * ((a + m + 1) * b) + k ≤ k * ((2 * (a + m + 1) + 1) * t))
+'Spike.square_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.multi_lower {L n b k : Nat} (hL : 4 ≤ L) (hn : L < n) (hc : Spike.Multi L n b k) : n * b ≤ k * ((n - 1) / L)
+'Spike.multi_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.multi_gap {L n t b k : Nat} (hL : 4 ≤ L) (hn : L < n) (ht : t = (n - 1) / L) (hbad : n < t * (L + 2))
+  (hc : Spike.Multi L n b k) : (2 * n + 1) * (n * b) + k ≤ k * ((2 * n + 1) * t)
+'Spike.multi_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.multi_iff {L n t b k : Nat} (hL : 4 ≤ L) (hn : L < n) (ht : t = (n - 1) / L) (hs : t * (L + 2) ≤ n) :
+  Spike.Multi L n b k ↔ n * b ≤ k * t
+'Spike.multi_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.tight_iff {L n t : Nat} (hL : 4 ≤ L) (hn : L < n) (ht : t = (n - 1) / L) : Spike.Multi L n t n ↔ t * (L + 2) ≤ n
+'Spike.tight_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.equality_rigid {L n b k : Nat} {f : Int → Nat → Nat} (hL : 4 ≤ L) (hn : L < n) (hf : Spike.Fold L n b k f)
+  (he : n * b = k * ((n - 1) / L)) (x : Int) (a : Nat) (ha : a < k) :
+  (Spike.total b fun j => if f (x + ↑n) j = a then 1 else 0) = Spike.total b fun j => if f x j = a then 1 else 0
+'Spike.equality_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spike.one_iff {L n k : Nat} : Spike.Can L n k ↔ Spike.Multi L n 1 k
+'Spike.one_iff' depends on axioms: [propext, Quot.sound]
+Spike.period_bound {L n k : Nat} {c : Int → Nat} (hL : 4 ≤ L) (hn : L < n) (hc : Spike.Proper L n k c)
+  (hp : Spike.Period n c) : n ≤ k * (n / (L + 2))
+'Spike.period_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Spike.SquareAdj : Nat → Nat → Int → Int → Prop :=
+fun m a x y => x ≠ y ∧ (Spike.Adj m a x y ∨ ∃ z, Spike.Adj m a x z ∧ Spike.Adj m a z y)
+def Spike.SquareCan : Nat → Nat → Nat → Prop :=
+fun m a k => ∃ c, (∀ (x : Int), c x < k) ∧ ∀ (x y : Int), Spike.SquareAdj m a x y → c x ≠ c y
+def Spike.SquareExact : Nat → Nat → Nat → Prop :=
+fun m a k => Spike.SquareCan m a k ∧ ∀ (j : Nat), Spike.SquareCan m a j → k ≤ j
+def Spike.SquareMulti : Nat → Nat → Nat → Nat → Prop :=
+fun m a b k =>
+  ∃ f,
+    (∀ (x : Int) (i : Nat), i < b → f x i < k) ∧
+      (∀ (x : Int) (i j : Nat), i < b → j < b → f x i = f x j → i = j) ∧
+        ∀ (x y : Int) (i j : Nat), Spike.SquareAdj m a x y → i < b → j < b → f x i ≠ f y j
+def Spike.ratio : Nat → Nat → Nat × Nat :=
+fun L n =>
+  have q := n / (L + 2);
+  have r := n % (L + 2);
+  if r = 0 ∨ r = L + 1 then (L + 2, 1)
+  else if r = L - 1 then (2 * n - L, 2 * q) else if r = L then (3 * n - 2 * L - 1, 3 * q) else (n, q)
+def Spike.value : Nat → Nat → Nat :=
+fun L n => ((Spike.ratio L n).fst - 1) / (Spike.ratio L n).snd + 1
+def Spike.answer : Nat → Nat → Nat :=
+fun m a =>
+  have s := (m - 15) / 70;
+  if m = 70 * s + 15 ∧ a = 630 * s + 145 then 172 * s + 40
+  else
+    if m = 24 ∧ a = 175 then 66
+    else
+      if m ≤ 5 ∨ (a + m + 1) / (2 * m + 3) ≤ 2 ∨ Spike.meets m a = true then Spike.value (2 * m + 1) (a + m + 1)
+      else
+        have n := a + m + 1;
+        have q := n / (2 * m + 3);
+        have P := Spike.Rectangle.boxPeriod (2 * m + 1) n q;
+        have B := Spike.Rectangle.boxCount q;
+        have k := 2 * ((P - 1) / (2 * B) + 1 + 1);
+        if n + 2 = q * (2 * m + 3) + (2 * m + 1) ∧ k < Spike.value (2 * m + 1) n then
+          if (k - 1) * (4 * q) < 4 * n - (2 * m + 1) then k else Spike.tighten m a k
+        else Spike.classify m a
+'Spike.answer' does not depend on any axioms
+'Spike.finiteTest' does not depend on any axioms
+exit 0

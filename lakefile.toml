@@ -1,0 +1,9 @@
+name = "spike-classification"
+version = "1.0.0"
+defaultTargets = ["Solution"]
+
+[[lean_lib]]
+name = "Spike"
+
+[[lean_lib]]
+name = "Solution"

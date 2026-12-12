@@ -1,0 +1,16 @@
+Reference https://github.com/QingCaiA/interval-spike-squares/tree/21b14ea1ce39cfebfb960d97af740a47cae97c4a
+Build both projects first. Put the old build library first on LEAN_PATH, then this build library. Use the platform search path separator.
+$ lean -j1 verification/CompareOld.lean
+'Spike.same_old_branches' depends on axioms: [propext]
+exit 0
+byte match  Spike/Arc.lean
+byte match  Spike/Basic.lean
+byte match  Spike/Count.lean
+byte match  Spike/Cycle.lean
+byte match  Spike/Double.lean
+byte match  Spike/Fold.lean
+byte match  Spike/Graph.lean
+byte match  Spike/Rigid.lean
+byte match  Spike/Scale.lean
+byte match  Spike/SquareFold.lean
+byte match  Spike/Windows.lean
